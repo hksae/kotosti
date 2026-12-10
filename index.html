@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Котости — собрание котов</title>
+  <meta name="description" content="Котости — галерея котов.">
+  <meta property="og:title" content="Котости">
+  <meta property="og:description" content="Котости — галерея котов.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#12100d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23191712'/%3E%3Ctext x='32' y='45' font-family='Georgia, serif' font-size='38' text-anchor='middle' fill='%23f2ede3'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <a class="wordmark" href="./">Котости</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-wash" id="hero-wash" aria-hidden="true"></div>
+      <h1 class="hero-title" id="hero-title">Собрание<br><em>котов</em></h1>
+    </section>
+
+    <section class="wall-section" aria-labelledby="wall-title">
+      <div class="section-head">
+        <h2 class="section-title" id="wall-title">Экспонаты</h2>
+        <p class="section-count" id="count">00 экземпляров</p>
+      </div>
+      <div class="wall" id="wall"></div>
+      <p class="empty" id="empty" hidden>Пока пусто. Первый кот появится здесь.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Котости</p>
+    <p>2026</p>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр экземпляра">
+    <button class="lb-close" type="button" data-close>Закрыть</button>
+    <button class="lb-nav lb-prev" type="button" data-prev aria-label="Предыдущий">←</button>
+    <figure class="lb-figure">
+      <img id="lb-img" src="" alt="">
+      <figcaption class="lb-caption" id="lb-caption"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" type="button" data-next aria-label="Следующий">→</button>
+  </dialog>
+
+  <script src="data/cats.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
